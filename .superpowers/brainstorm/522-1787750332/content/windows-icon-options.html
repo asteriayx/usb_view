@@ -1,0 +1,38 @@
+<h2>Windows 图标方向</h2>
+<p class="subtitle">请选择希望出现在桌面、任务栏和 exe 文件上的图标</p>
+
+<div class="cards">
+  <div class="card" data-choice="brand" onclick="toggleSelect(this)">
+    <div class="card-image" style="display:flex;justify-content:center;padding:28px;background:#f4f7fb">
+      <img src="app_icon.png" alt="现有品牌图标" style="width:180px;height:180px;border-radius:38px;box-shadow:0 18px 40px rgba(5,24,52,.22)">
+    </div>
+    <div class="card-body">
+      <h3>A · 现有品牌图标（推荐）</h3>
+      <p>与 Android 完全统一，USB 插头、四端口和监测波形信息完整，辨识度最高。</p>
+    </div>
+  </div>
+
+  <div class="card" data-choice="flat" onclick="toggleSelect(this)">
+    <div class="card-image" style="display:flex;justify-content:center;align-items:center;padding:28px;background:#f4f7fb">
+      <div style="width:180px;height:180px;border-radius:38px;background:#123a72;display:flex;align-items:center;justify-content:center;box-shadow:0 18px 40px rgba(18,58,114,.22)">
+        <div style="font-size:92px;color:white;line-height:1">♆</div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>B · 扁平 USB 图标</h3>
+      <p>小尺寸任务栏更简洁，但会弱化“四端口监测管家”的产品特征。</p>
+    </div>
+  </div>
+
+  <div class="card" data-choice="monogram" onclick="toggleSelect(this)">
+    <div class="card-image" style="display:flex;justify-content:center;align-items:center;padding:28px;background:#f4f7fb">
+      <div style="width:180px;height:180px;border-radius:42px;background:white;border:10px solid #245dad;display:flex;align-items:center;justify-content:center;box-shadow:0 18px 40px rgba(36,93,173,.18)">
+        <div style="font-size:86px;font-weight:800;color:#245dad;letter-spacing:-8px;margin-left:-8px">U4</div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>C · U4 字标</h3>
+      <p>工业软件感更强，但初次看到时不如 USB 图形直观。</p>
+    </div>
+  </div>
+</div>
